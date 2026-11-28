@@ -19,42 +19,10 @@
   .step-card h3{font-size:23px;margin-bottom:6px}
   .step-card svg{margin-bottom:8px}
 }
-
-.voices{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr);gap:7%;align-items:start}
-.voices h2{max-width:13ch;margin:0}
-.voices-list{display:grid;gap:18px}
-.voice{border:0;padding:0}
-.voice summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#e5e9dc;color:var(--ink);border-radius:20px 20px 20px 4px;padding:15px 19px;min-height:52px;font:400 clamp(21px,2.2vw,30px)/1.22 Georgia,serif;list-style:none}
-.voice summary::-webkit-details-marker{display:none}
-.voice summary::after{content:"";position:absolute;left:0;bottom:-6px;border-top:8px solid #e5e9dc;border-right:10px solid transparent}
-.voice[open] summary{background:var(--paper)}
-.voice[open] summary::after{border-top-color:var(--paper)}
-.voice summary span{position:relative;flex:none;width:23px;height:23px;border:1px solid #9ba89a;border-radius:50%}
-.voice summary span::before,.voice summary span::after{content:"";position:absolute;inset:10px 5px auto;height:1px;background:currentColor}
-.voice summary span::after{transform:rotate(90deg)}
-.voice[open] summary span::after{display:none}
-.voice p{margin:16px 6px 0 15px;padding:0 0 0 13px;border-left:2px solid #c99978;font-size:16px;line-height:1.5;color:#edf0e4}
-@media(max-width:760px){.voices{grid-template-columns:1fr;gap:24px}.voices h2{max-width:18ch}.voice summary{padding:14px 15px}}
 </style>
 <header id="inicio"><a class="brand" href="#inicio"><i class="mark" aria-hidden="true"></i>Conductas Reparadoras</a><nav aria-label="Principal"><a href="#prado">Sobre Prado</a><a href="#proceso">Cómo funciona</a><a class="outline" href="#llamada">Primera llamada</a></nav></header>
 <main><section class="hero"><div><div class="eyebrow">Acompañamiento online para hombres</div><h1>Dices «estoy bien»,<br>pero hay cosas<br><em>que te guardas.</em></h1><p class="intro">Soy Prado. Si estás atravesando una separación o te preocupa cómo estar presente para tus hijos, podemos empezar por lo que hoy te cuesta contar.</p><button class="button reserva">Reservar mi primera llamada</button><p class="meta">15 minutos · Online · Gratuita y sin compromiso</p></div><figure class="portrait"><img src="prado.png" alt="Retrato de Prado" width="1122" height="1402"><figcaption><b>Prado</b><span>Acompañamiento personal</span></figcaption></figure></section>
-<section id="frases" class="voices block" aria-labelledby="frases-titulo">
-  <h2 id="frases-titulo">¿Te suena alguna de estas frases?</h2>
-  <div class="voices-list">
-    <details class="voice" open>
-      <summary>«Me separé y aún me duele»<span aria-hidden="true"></span></summary>
-      <p>Tomaste una decisión y, aun así, echas de menos la vida que compartíais.</p>
-    </details>
-    <details class="voice">
-      <summary>«Me preocupa cómo están mis hijos»<span aria-hidden="true"></span></summary>
-      <p>Quieres estar cerca de ellos mientras tú también te adaptas a la separación.</p>
-    </details>
-    <details class="voice">
-      <summary>«Otra vez me pasa lo mismo»<span aria-hidden="true"></span></summary>
-      <p>Hay algo que se repite en tus relaciones y quieres entender qué haces cuando aparece.</p>
-    </details>
-  </div>
-</section>
+<section id="frases" class="band block"><h2>¿Te suena alguna de estas frases?</h2><div class="three"><article><h3>«Me separé y aún me duele».</h3><p>Tomaste una decisión y, aun así, echas de menos la vida que compartíais.</p></article><article><h3>«Me preocupa cómo están mis hijos».</h3><p>Quieres estar cerca de ellos mientras tú también te adaptas a la separación.</p></article><article><h3>«Otra vez me pasa lo mismo».</h3><p>Hay algo que se repite en tus relaciones y quieres entender qué haces cuando aparece.</p></article></div></section>
 <section id="prado" class="block split"><div><div class="eyebrow">Sobre Prado</div><h2>Podemos empezar por una conversación pendiente.</h2><button type="button" class="button reserva">Reservar mi primera llamada</button></div><div><p>Quizá quieres hablar con tu expareja sobre los horarios de tus hijos y cada intento acaba en reproches. Podemos partir de esa última conversación. ¿Qué necesitabas pedir? ¿En qué momento dejaste de decir lo que pensabas?</p><p>Así podemos trabajar los límites y los vínculos desde situaciones que reconoces en tu día a día. Tú eliges qué quieres traer a la sesión.</p></div></section>
 <section id="proceso" class="wash block"><div class="eyebrow">Cómo funciona</div><h2>La primera vez que hablamos.</h2><ol class="steps" role="list">
   <li><span class="step-number" aria-hidden="true">1</span><div class="step-card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z"/><path d="M7 9h6m-6 3h4"/></svg><h3>Me cuentas qué te trae</h3><p>Tenemos 15 minutos por videollamada. Puedes empezar por algo que te haya pasado esta semana.</p></div></li>
