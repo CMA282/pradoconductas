@@ -61,7 +61,7 @@
       }
     }
   }, {rootMargin: '0px 0px -6% 0px'});
-  const blocks = document.querySelectorAll('main .block .eyebrow, main .block h2, #frases article, #prado p, #prado .reserva, .steps li, main details, #llamada p, #llamada .reserva, footer > *');
+  const blocks = document.querySelectorAll('main .block .eyebrow, main .block h2, #frases article, #prado p, #prado .reserva, .steps li, main details, #llamada p, #llamada .reserva');
   const upcoming = Array.from(blocks).filter(block => block.getBoundingClientRect().top >= window.innerHeight);
   for (const block of upcoming) {
     block.classList.add('scroll-reveal', 'is-waiting');
